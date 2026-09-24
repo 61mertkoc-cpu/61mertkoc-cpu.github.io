@@ -1,11 +1,208 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Wobbly Bottle Developer Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wobbly Bottle: Party Game - Official Support & Privacy</title>
+    <style>
+        :root {
+            --bg-color: #030712;
+            --card-bg: rgba(15, 23, 42, 0.75);
+            --primary-neon: #00f2fe;
+            --accent-pink: #ff0844;
+            --accent-gold: #ffc800;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-glow: rgba(0, 242, 254, 0.3);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-image: 
+                radial-gradient(circle at 20% 15%, rgba(0, 242, 254, 0.12) 0%, transparent 40%),
+                radial-gradient(circle at 80% 80%, rgba(255, 8, 68, 0.10) 0%, transparent 40%);
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 30px;
+        }
+
+        .logo-title {
+            font-size: 2.8rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #ffc800 0%, #00f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+            text-shadow: 0 0 30px rgba(0, 242, 254, 0.4);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        main {
+            max-width: 860px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 20px 60px;
+            flex: 1;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-glow);
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 28px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #ffffff;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: #cbd5e1;
+            font-size: 1.05rem;
+        }
+
+        .contact-box {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(0, 242, 254, 0.15), rgba(255, 8, 68, 0.15));
+            border: 1px solid var(--primary-neon);
+            border-radius: 12px;
+            padding: 16px 24px;
+            margin-top: 10px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .contact-box:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+            background: linear-gradient(135deg, rgba(0, 242, 254, 0.25), rgba(255, 8, 68, 0.25));
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+        }
+
+        .faq-question {
+            font-weight: 700;
+            color: var(--primary-neon);
+            margin-bottom: 6px;
+            font-size: 1.1rem;
+        }
+
+        .faq-answer {
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
 </head>
 <body>
-    <h1>Wobbly Bottle: Party Game</h1>
-    <p>Official developer portal for Wobbly Bottle.</p>
+
+    <header>
+        <h1 class="logo-title">Wobbly Bottle</h1>
+        <div class="subtitle">Official Support & Customer Care Portal</div>
+    </header>
+
+    <main>
+        <!-- Support Section -->
+        <section class="card" id="support">
+            <h2>💬 Customer Support & Help</h2>
+            <p>Welcome to the official support center for <strong>Wobbly Bottle: Party Game</strong> on iOS and Android. If you have any inquiries, feedback, bug reports, or require assistance with in-app purchases, we are here to assist you.</p>
+            
+            <p>Our dedicated support team is available 24/7 to resolve any questions or issues:</p>
+            
+            <a href="mailto:61mertkoc@gmail.com?subject=Wobbly%20Bottle%20Support%20Request" class="contact-box">
+                ✉️ Email Developer Support: 61mertkoc@gmail.com
+            </a>
+            
+            <p style="margin-top: 20px; font-size: 0.95rem; color: #94a3b8;">
+                <strong>Developer:</strong> Mert Koç<br>
+                <strong>Response Time:</strong> Typically within 24 hours.
+            </p>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="card" id="faq">
+            <h2>❓ Frequently Asked Questions (FAQ)</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">How does Wobbly Bottle work?</div>
+                <div class="faq-answer">Wobbly Bottle reimagines classic spin-the-bottle with physics-driven wobbles, unpredictable curves, 5 unique thematic card packs, and multilingual Truth & Dare prompts. The bottle's base identifies the questioner, while the tip bends to point to the answerer.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How do I restore my VIP purchase?</div>
+                <div class="faq-answer">If you purchased VIP on Apple App Store or Google Play Store and changed devices, simply tap on the VIP button or Profile screen in the app. The app automatically verifies your Apple ID / Google account receipts and restores VIP status immediately at no additional cost.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How do I switch languages?</div>
+                <div class="faq-answer">Tap the flag icon located at the top-right corner of the screen to switch between English (EN), Turkish (TR), German (DE), and Spanish (ES) instantly. All 800+ questions and UI elements will adapt in real time.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What is the age recommendation?</div>
+                <div class="faq-answer">Wobbly Bottle is recommended for ages 17+ due to mature and suggestive themes in the Party and Spicy challenge decks.</div>
+            </div>
+        </section>
+
+        <!-- Privacy Policy Summary -->
+        <section class="card" id="privacy">
+            <h2>🔒 Privacy Policy & Data Safety</h2>
+            <p>Your privacy is important to us. Wobbly Bottle: Party Game is designed with user confidentiality in mind:</p>
+            <ul style="margin-left: 20px; color: #cbd5e1; margin-bottom: 16px;">
+                <li>We do not collect personal identifying information (PII) such as your real name, address, or phone number.</li>
+                <li>Player names entered in game sessions are processed locally on your device only and are never transmitted to external servers.</li>
+                <li>In-app purchases are securely managed through Apple App Store StoreKit and Google Play Billing APIs.</li>
+            </ul>
+            <p>For detailed inquiries regarding our privacy standards, please contact us at <a href="mailto:61mertkoc@gmail.com" style="color: var(--primary-neon);">61mertkoc@gmail.com</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Mert Koç. All rights reserved. Wobbly Bottle: Party Game.
+    </footer>
+
 </body>
 </html>
