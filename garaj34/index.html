@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Garaj34 Online • İstanbul’da galeri simülatörü</title><meta name="description" content="İstanbul’da bir galeri aç, araç alıp sat, hayalindeki arabayı modifiye et ve arkadaşlarınla Boğaz’da buluş."><meta property="og:title" content="Garaj34 Online • İstanbul’da galeri simülatörü"><meta property="og:description" content="İstanbul’da bir galeri aç, araç alıp sat, hayalindeki arabayı modifiye et ve arkadaşlarınla Boğaz’da buluş."><meta property="og:image" content="https://61mertkoc-cpu.github.io/garaj34/assets/bogaz.jpg?v=271226"><meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080"><meta property="og:image:alt" content="Garaj34’te gün batımında Boğaz kıyısında kırmızı spor otomobil"><link rel="stylesheet" href="../style.css"><link rel="icon" href="assets/logo.png"><style>
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Garaj34 Online • İstanbul’da galeri simülatörü</title><meta name="description" content="İstanbul’da galerini kur, araç alıp sat ve arkadaşlarınla Boğaz’da buluş. Android’de Google Play, iPhone’da TestFlight ile teste katıl."><meta property="og:title" content="Garaj34 Online • İstanbul’da galeri simülatörü"><meta property="og:description" content="İstanbul’da galerini kur, araç alıp sat ve arkadaşlarınla Boğaz’da buluş. Android’de Google Play, iPhone’da TestFlight ile teste katıl."><meta property="og:image" content="https://61mertkoc-cpu.github.io/garaj34/assets/bogaz.jpg?v=271226"><meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080"><meta property="og:image:alt" content="Garaj34’te gün batımında Boğaz kıyısında kırmızı spor otomobil"><link rel="stylesheet" href="../style.css"><link rel="icon" href="assets/logo.png"><style>
 .hero .platforms{display:flex;flex-wrap:wrap;gap:9px;width:100%;margin:22px 0 16px}
 .platforms button{display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 16px;background:#0a1426de;border:1px solid #65748c;color:white;font-weight:700;border-radius:14px;min-height:54px}
 .platforms button[aria-selected=true]{background:var(--mint);border-color:var(--mint);color:#081923}
@@ -12,6 +12,11 @@
 .hero .join a.btn{display:flex;font-size:15px;justify-content:space-between;padding:12px 15px;margin:8px 0;gap:4px;text-align:left}
 .join .btn.secondary{color:white;background:#24344d}
 .hero .join small{font-size:13px;line-height:1.45;margin-top:12px}
+.hero .join .install{margin:14px 0 0;line-height:1.45}
+#invite{display:flex;align-items:center;gap:8px;min-height:44px;margin:6px 0 -8px;padding:6px 2px;border:0;background:transparent;color:var(--mint);font-size:15px;font-weight:700}
+#invite:hover{text-decoration:underline}
+#invite-result:not(:empty){display:block;font-size:14px;margin-top:6px;color:white}
+#invite-link{width:min(100%,455px);padding:10px;font-size:16px;border-radius:8px;border:1px solid var(--line)}
 .shots img{height:auto}
 .hero h1{font-size:clamp(38px,4.8vw,60px)}
 .hero:before{height:min(100%,74vw,940px);background:linear-gradient(0deg,#10172a 1%,transparent 22%),linear-gradient(90deg,#10172a 2%,#10172af7 28%,#10172ab8 43%,#10172a00 64%),url("assets/bogaz-genis.jpg?v=271226") left 65%/147% auto no-repeat}
@@ -32,10 +37,16 @@
 <small>Katılma düğmesini görmüyorsan Google’da oturum açıp <a href="https://groups.google.com/g/garaj34-online-test/about" target="_blank" rel="noopener">Hakkında sayfasını aç</a>. İkinci adımda aynı hesapla testçi olmayı onayla. Ardından oyunu indir.</small>
 </div>
 <div id="apple" class="join" role="tabpanel" aria-labelledby="ios" hidden>
-<strong>iPhone sürümü yakında</strong>
-<p>App Store bağlantısı hazır olduğunda burada bulabilirsin.</p>
-<a class="btn" href="https://www.instagram.com/garaj34online/">Instagram’da takip et <span>↗</span></a>
+<strong>iPhone’da TestFlight ile katıl</strong>
+<p>Bu sayfayı iPhone’unda Safari ile aç. TestFlight’ı yükledikten sonra buraya dön ve daveti aç.</p>
+<a class="btn" href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">1. TestFlight’ı ücretsiz yükle <span aria-hidden="true">↗</span></a>
+<a class="btn secondary" href="https://testflight.apple.com/join/YWufpxTY" target="_blank" rel="noopener">2. Garaj34 davetini aç <span aria-hidden="true">↗</span></a>
+<p class="install"><b>3.</b> TestFlight’ta önce <b>Kabul Et</b>, sonra <b>Yükle</b> düğmesine dokun. Oyun zaten yüklüyse <b>Güncelle</b> düğmesini kullan.</p>
+<small>Yeni testçi kabul edilmediği yazıyorsa Apple’ın beta onayından sonra aynı daveti tekrar aç. Davet kodu gerekmez.</small>
 </div>
+<button type="button" id="invite"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5 15.4 6.5M8.6 13.5l6.8 4"/></svg>Arkadaşını davet et</button>
+<span id="invite-result" role="status"></span>
+<input id="invite-link" type="text" aria-label="Garaj34 test bağlantısı" readonly hidden>
 <a class="trailer" href="https://www.youtube.com/watch?v=o0_EQWtKyrY"><span aria-hidden="true">▶</span> Fragmanı izle</a></div></section>
 <section class="strip"><div class="row"><h2>İstanbul’da bir gün</h2><div class="controls"><button aria-label="Önceki görsel" id="prev">←</button><button aria-label="Sonraki görsel" id="next">→</button></div></div>
 <p>İkitelli’de ilk satışın için el sıkış. İstanbul Park’ta arkadaşlarınla piste çık, gün batımında Ortaköy’de buluş. Hava kararınca da neonları yakıp köprüden geç.</p>
@@ -59,7 +70,26 @@ function selectDevice(active){
 }
 const recommended=el(device(navigator.userAgent,navigator.maxTouchPoints));
 if(recommended){recommended.querySelector('b').hidden=false;recommended.parentElement.prepend(recommended)}
-selectDevice(recommended||tabs[0]);
+const requested=new URLSearchParams(location.search).get('platform');
+selectDevice(tabs.find(tab=>tab.id===requested)||recommended||tabs[0]);
+const inviteLink='https://61mertkoc-cpu.github.io/garaj34/';
+el('invite').onclick=async()=>{
+ const status=el('invite-result'),field=el('invite-link');
+ status.textContent='';field.hidden=true;
+ if(navigator.share){
+  try{
+   await navigator.share({title:'Garaj34 Online',text:'Garaj34’te buluşalım! Telefonunu seçip teste katıl.',url:inviteLink});
+   return;
+  }catch(error){if(error.name==='AbortError')return}
+ }
+ try{
+  await navigator.clipboard.writeText(inviteLink);
+  status.textContent='Davet bağlantısı kopyalandı.';
+ }catch{
+  status.textContent='Bu bağlantıyı kopyalayıp paylaşabilirsin.';
+  field.value=inviteLink;field.hidden=false;field.focus();field.select();
+ }
+};
 for(const tab of tabs){tab.onclick=()=>selectDevice(tab);tab.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();const next=tabs.find(x=>x!==tab);selectDevice(next);next.focus()}}}
 function step(d){let w=gallery.children[1].offsetLeft-gallery.children[0].offsetLeft;let i=Math.round(gallery.scrollLeft/w);gallery.scrollTo({left:((i+d+8)%8)*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
 el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1)
